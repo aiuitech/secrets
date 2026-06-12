@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "pastebin",
+  "account_id": "797ac9a450f9bde8b6f44e405394b59b",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-12",
+  "routes": [
+    { "pattern": "secrets.aiui.tech", "custom_domain": true }
+  ],
+  "kv_namespaces": [
+    { "binding": "SECRETS", "id": "2915a8fa53234508bcd1227f82b533b1" }
+  ],
+  "observability": { "enabled": true }
+}
